@@ -9,4 +9,3 @@ for _ in range(next(d)):
   j=bisect_left(p,x);p[j:j+1]=[x]
  o+=len(p),
 open('/output/'+i[:-2]+'out','w').write('\n'.join(map(str,o)))
-
